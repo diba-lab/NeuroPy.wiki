@@ -9,6 +9,13 @@
 ### User Guide
 
 ### API Reference
+- Analyses
+- [Core](https://github.com/diba-lab/NeuroPy/wiki/wiki)
+Insert super cool description here
+- I/O
+- Plotting
+- Utilities
+
 
 
 ## Citing This Package
