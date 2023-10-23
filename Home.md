@@ -6,6 +6,10 @@
 - SciPy 1.6.2
 
 ## How the documentation is organized
+### User Guide
+
+### API Reference
+
 
 ## Citing This Package
 If you use NeuroPy in your research, please consider citing it.
