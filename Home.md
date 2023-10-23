@@ -10,8 +10,7 @@
 
 ### API Reference
 - Analyses
-- [Core](https://github.com/diba-lab/NeuroPy/wiki/wiki)
-Insert super cool description here
+- Core
 - I/O
 - Plotting
 - Utilities
