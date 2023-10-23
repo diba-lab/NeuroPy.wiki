@@ -1,7 +1,7 @@
 # Getting Started
 - [Installation](https://github.com/diba-lab/NeuroPy/wiki/Installation)
 - NeuroPy Quickstart
-- NeuroPy: Absolute Basics
+- NeuroPy: Basics
 
 # Fundamentals and Usage
 - Tutorials
