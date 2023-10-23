@@ -7,10 +7,14 @@
 
 ## How the documentation is organized
 ### User Guide
-- Getting Started
-- Fundamentals and Usage
-- Advanced Usage and Interoperability?
-
+#### Getting Started
+- Installation
+- NeuroPy Quickstart
+- NeuroPy: Basics
+#### Fundamentals and Usage
+- Coming Soon...
+#### Advanced Usage and Interoperability?
+- TBD
 ### API Reference
 - Analyses
 - Core
