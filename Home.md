@@ -7,6 +7,9 @@
 
 ## How the documentation is organized
 ### User Guide
+- Getting Started
+- Fundamentals and Usage
+- Advanced Usage and Interoperability?
 
 ### API Reference
 - Analyses
