@@ -1,6 +1,6 @@
 # Analyses
 
-# [Core](https://github.com/diba-lab/NeuroPy/wiki/wiki)
+# [Core](hhttps://github.com/diba-lab/NeuroPy/wiki/core)
 Insert super cool description here
 
 # I/O
